@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NexusTrade - Deriv Pro Terminal",
+  "description": "A high-performance third-party trading interface for Deriv assets featuring real-time charts, AI-driven market analysis, and a live voice-enabled trading coach powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
